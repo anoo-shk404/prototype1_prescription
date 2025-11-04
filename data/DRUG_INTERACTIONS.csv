@@ -1,0 +1,23 @@
+Drug 1,Drug 2,Severity,Primary Risk,Clinical Action Required
+Cyclosporine,Tacrolimus,CONTRAINDICATED,Severe nephrotoxicity,Never use together
+Warfarin,Aspirin,MAJOR,1.5-2x increased bleeding risk,Avoid unless recent MI/stent; monitor closely
+Ketoconazole,Tacrolimus,MAJOR,3-10x increase in tacrolimus levels,Reduce tacrolimus 50-75%; intensive monitoring
+Ketoconazole,Cyclosporine,MAJOR,3-10x increase in cyclosporine levels,Reduce cyclosporine 50-75%; intensive monitoring
+Enalapril,Spironolactone,MAJOR,Life-threatening hyperkalemia,Monitor potassium closely; consider alternative diuretic
+Telmisartan,Spironolactone,MAJOR,Life-threatening hyperkalemia,Monitor potassium closely; consider alternative diuretic
+Losartan,Spironolactone,MAJOR,Life-threatening hyperkalemia,Monitor potassium closely; consider alternative diuretic
+Warfarin,Cotrimoxazole,MODERATE-MAJOR,Increased warfarin effect/bleeding,Monitor INR closely when starting/stopping
+Mycophenolate,Cyclosporine,MODERATE-MAJOR,Reduced mycophenolate levels,May need higher MMF doses
+Warfarin,Atorvastatin,MODERATE,Increased warfarin effect,Monitor INR when starting/stopping statin
+Tacrolimus,Azathioprine,MODERATE,Additive immunosuppression/infection risk,Standard transplant therapy; close monitoring required
+Tacrolimus,Mycophenolate,MODERATE,Additive immunosuppression/infection risk,Standard transplant therapy; close monitoring required
+Cyclosporine,Azathioprine,MODERATE,Additive immunosuppression/infection risk,Standard transplant therapy; close monitoring required
+Cyclosporine,Mycophenolate,MODERATE,Additive immunosuppression/infection risk,Standard transplant therapy; close monitoring required
+Atenolol,Amlodipine,MODERATE,Hypotension/bradycardia,Monitor BP and heart rate
+Metoprolol XL,Amlodipine,MODERATE,Hypotension/bradycardia,Monitor BP and heart rate
+Carvedilol,Amlodipine,MODERATE,Hypotension/bradycardia,Monitor BP and heart rate
+Warfarin,Dabigatran,CONTRAINDICATED,Excessive bleeding risk,Do not use together - both are anticoagulants
+Warfarin,Apixaban,CONTRAINDICATED,Excessive bleeding risk,Do not use together - both are anticoagulants
+Dabigatran,Apixaban,CONTRAINDICATED,Excessive bleeding risk,Do not use together - both are anticoagulants
+Dabigatran,Aspirin,MAJOR,Increased bleeding risk,Use only if specific indication; monitor for bleeding
+Apixaban,Aspirin,MAJOR,Increased bleeding risk,Use only if specific indication; monitor for bleeding

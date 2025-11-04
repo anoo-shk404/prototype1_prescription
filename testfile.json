@@ -1,0 +1,138 @@
+{
+    "document_type": "medical_prescription",
+    "patient_demographics": {
+        "age": 37,
+        "sex": "F",
+        "pattern_matched": "pattern_5"
+    },
+    "diagnosis": {
+        "provisional_diagnosis": "LUPUS NEPHRITIS- class 4+5 s/p Eurolupus (dec 2019, jan 24)nephrotic syndrome- shrunken kidneyss/p 4 th dose cyclophosphamide 750mg on 1/812/24- NIH regimesystemic hypertensiongross ascites- high SAAG low Protein, LUPUS NEPHRITIS- class 4+5 s/p Eurolupus (dec 2019, jan 24)nephrotic syndrome- shrunken kidneyss/p 4 th dose cyclophosphamide 750mg on 18/11/24- NIH regimensystemic hypertensiongross ascites- high SAAG low Protein,"
+    },
+    "patient_history": {
+        "full_history": "Present LUPUS NEPHRITIS- class 4+5 s/p Eurolupus (dec 2019, jan 24)|nephrotic syndrome- shrunken Illness kidneys|s/p 4 th dose cyclophosphamide 750mg on 18/11/24- NIH regimen|systemic hypertension|gross ascites- high SAAG low Protein Nov 2019- new onset GTCS MRI brain- ?PRES, T2 hyperintensities in parieto-occipital lobe. Cr-1.4 URME- 3+Protein, 6-8 RBCs Renal biopsy(outside)- 27 G- 1G globally sclerosed 18 G- segmental and global mesangial hypercellularity, capillary loops lined by thickened BM with holes and spikes on silver stain. 8G- partial cellular crescents 7G- hyaline thrombi IFTA=10% IF- diffuse 4+ granular IgG, IgA, IgM, C3, C1q, k/lambda in glomerular capillary wall and mesangium. s/o LN \u2013 4+5 Received Eurolupus IV cyclophosphamide 500mg (Dec 2019-march 2020) March 2020-Cr-0.6 urine alb-1+, serum albumin 3.6 - Partial remission Maintenance therapy with Azathioprine 100mg 1-0-0, prednisolone 10mg 1-0-0 September 2021- flare - urine Alb 3+, upcr-2.8 \u2013 steroid dose increased March 22- MMS 180mg od started. Oct 22- received IVMP pulse x 3d Dec 22- cr=1.0, alb 3+, serum alb- 2.8 - Started on MMF \u2013 lost to follow up October 2023 - worsening pedal edema, abdominal distension \u2013 creat was elevated Usg kub-bilateral contracted kidneys. Renal biopsy- no tissues in biopsy. MMF, pred 10mg restarted July 24 - presented with breathlessness, pedal edema, abdominal distension. Iv methylprednisolone 500mg x 3 days followed by 0.5mg/kg Ascites -high SAAG low protein - no e/o CLD/ Cardiac etiology for ascites UGIE - normal Kidney sizes- borderline- biopsy deferred and started on NIH regimen ANA 1+, Anti ds DNA- weakly positive C3 C4 normal Creatalb upcr 1/1/2024 - 5.3 19/1/2024- 8.5 1.6 2/24 3.2 7/2024- 3.6 1.8 13.5 9/24 3.1 2.4 11.0 10/24 3.9 2.4 9.0 11/24 5.1 2.1 9.6 12/24 5.7 - 1st - 750 mg - 14/08/24 2nd - 750mg - 11/9/2024 3rd - 750mg - 11/10/2024 4th \u2013 750mg \u2013 18/11/24 Generalised abdominal pain, distension No fever No oliguria, pedal edema Cbc \u2013 8.7/ 6180/ 226 PTH -153 Ferritin \u2013 250. B12 \u2013 high"
+    },
+    "examination": {
+        "general_examination": {
+            "BP": "185/137",
+            "Pulse": "100 bpm",
+            "Weight": "62.00kg",
+            "Appearance": "massive ascites+"
+        }
+    },
+    "procedure_plan": {},
+    "prescription": {
+        "medications": [
+            {
+                "serial_number": 1,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "PREDNISOLONE",
+                "strength": "10 MG",
+                "frequency": "1-0-0-0",
+                "duration": 15,
+                "availability": "Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 2,
+                "route": "UNKNOWN",
+                "form": "UNKNOWN",
+                "name": "CALCIUM",
+                "strength": "10MG",
+                "frequency": "UNKNOWN",
+                "duration": 0,
+                "availability": "Unknown",
+                "pattern_used": "fallback"
+            },
+            {
+                "serial_number": 3,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "AMLODIPINE",
+                "strength": "10MG",
+                "frequency": "0-0-0-1",
+                "duration": 15,
+                "availability": "Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 4,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "MINIPRESS-XL",
+                "strength": "10MG",
+                "frequency": "1-0-0-1",
+                "duration": 15,
+                "availability": "Not Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 5,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "FRUSEMIDE",
+                "strength": "80MG",
+                "frequency": "1-1-0-0",
+                "duration": 15,
+                "availability": "Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 6,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "FAMOTIDINE",
+                "strength": "20MG",
+                "frequency": "1-0-0-1",
+                "duration": 15,
+                "availability": "Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 7,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "SODIUM BICARBONATE",
+                "strength": "500MG",
+                "frequency": "1-0-0-1",
+                "duration": 15,
+                "availability": "Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 8,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "METOPROLOL-XL",
+                "strength": "12.5MG",
+                "frequency": "1-0-0-1",
+                "duration": 15,
+                "availability": "Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 9,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "WARFARIN",
+                "strength": "5MG",
+                "frequency": "0-1-0",
+                "duration": 15,
+                "availability": "Available",
+                "pattern_used": 1
+            },
+            {
+                "serial_number": 10,
+                "route": "ORAL",
+                "form": "CAP/TAB",
+                "name": "metalozone",
+                "strength": "5mg",
+                "frequency": "1-0-0-1",
+                "duration": 30,
+                "availability": "Available",
+                "pattern_used": 1
+            }
+        ]
+    },
+    "processed_date": "2025-10-26T21:52:29.062013"
+}

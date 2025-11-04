@@ -1,0 +1,6 @@
+pandas
+numpy
+chromadb
+sentence-transformers
+faiss-cpu
+requests
